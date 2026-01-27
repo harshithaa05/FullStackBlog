@@ -1,0 +1,9 @@
+# Ignore the massive folder that holds libraries
+node_modules/
+
+# Ignore your private passwords and API keys
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
